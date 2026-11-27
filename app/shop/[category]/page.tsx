@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { categories, getCategory, newProducts, productsIn } from "@/lib/catalog";
 import { ProductGrid } from "@/components/product/product-card";
 import { ShopHeader } from "@/components/shop-header";
-import { NewsletterBand } from "@/components/newsletter-band";
+import { VisitCta } from "@/components/visit-cta";
 
 export function generateStaticParams() {
   return [...categories.map((c) => ({ category: c.slug })), { category: "new" }];
@@ -31,7 +31,7 @@ export default async function CategoryPage({ params }: PageProps<"/shop/[categor
       <div className="pb-24">
         <ProductGrid products={r.items} />
       </div>
-      <NewsletterBand />
+      <VisitCta />
     </>
   );
 }

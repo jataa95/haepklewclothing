@@ -174,14 +174,55 @@ export function related(product: Product, limit = 3) {
 export type Reel = {
   id: string;
   video: { src: string; poster: string };
+  /** Short hook shown large on the card. */
+  title: string;
   caption: string;
   productSlug: string;
 };
 
+const r = (f: string) => ({ src: `/media/video/reel-${f}.mp4`, poster: `/media/video/reel-${f}.jpg` });
+
 export const reels: Reel[] = [
-  { id: "wine", video: v("wine"), caption: "Wine patterned lace, styled with a fila.", productSlug: "patterned-lace-senator-set" },
-  { id: "lime", video: v("lime"), caption: "Lime eyelet — the colour of the season.", productSlug: "eyelet-lace-senator-set" },
-  { id: "denim", video: v("denim"), caption: "@JIDEX tries the studded jorts.", productSlug: "studded-denim-jorts" },
-  { id: "orange", video: v("orange"), caption: "Orange eyelet, fitted in the showroom.", productSlug: "eyelet-lace-senator-set" },
-  { id: "mint", video: v("mint"), caption: "Jalabias are available in all colours.", productSlug: "kaftan-jalabia" },
+  {
+    id: "pov",
+    video: r("pov"),
+    title: "POV: you found the fit",
+    caption: "One eyelet senator, every colour on the rail — the lace that makes every fit look expensive.",
+    productSlug: "eyelet-lace-senator-set",
+  },
+  {
+    id: "denim",
+    video: r("denim"),
+    title: "“Na you sow am?”",
+    caption: "Yes — we did. @JIDEX in our studded baggy jorts, cut and sewn in the Surulere workshop.",
+    productSlug: "studded-denim-jorts",
+  },
+  {
+    id: "lime",
+    video: r("lime"),
+    title: "Loud colour, clean cut",
+    caption: "Lime eyelet senator with the fila to match. Proof you don't need a print to stand out.",
+    productSlug: "eyelet-lace-senator-set",
+  },
+  {
+    id: "orange",
+    video: r("orange"),
+    title: "Fitting day",
+    caption: "Straight off the rail and into the mirror — orange eyelet, adjusted in the showroom while he waited.",
+    productSlug: "eyelet-lace-senator-set",
+  },
+  {
+    id: "mint",
+    video: r("mint"),
+    title: "Jalabia, any colour",
+    caption: "Mint today, your colour tomorrow. Full length, soft drape, finished with a matching tassel.",
+    productSlug: "kaftan-jalabia",
+  },
+  {
+    id: "sky",
+    video: r("sky"),
+    title: "Fresh off the machine",
+    caption: "Sky-blue jalabia, pressed, tasselled and packed for delivery. Every order leaves the workshop like this.",
+    productSlug: "kaftan-jalabia",
+  },
 ];

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { products } from "@/lib/catalog";
 import { ProductGrid } from "@/components/product/product-card";
 import { ShopHeader } from "@/components/shop-header";
-import { NewsletterBand } from "@/components/newsletter-band";
+import { VisitCta } from "@/components/visit-cta";
 
 export const metadata: Metadata = { title: "Shop" };
 
@@ -17,7 +17,7 @@ export default function ShopPage() {
       <div className="pb-24">
         <ProductGrid products={products} />
       </div>
-      <NewsletterBand />
+      <VisitCta />
     </>
   );
 }

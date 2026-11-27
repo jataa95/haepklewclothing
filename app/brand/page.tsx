@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { InViewVideo } from "@/components/in-view-video";
-import { NewsletterBand } from "@/components/newsletter-band";
+import { VisitCta } from "@/components/visit-cta";
 
 export const metadata: Metadata = { title: "Brand" };
 
@@ -55,7 +55,7 @@ export default function BrandPage() {
         </figure>
       </section>
 
-      <NewsletterBand />
+      <VisitCta />
     </>
   );
 }

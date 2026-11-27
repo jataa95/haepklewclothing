@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { formatPostDate, getPost, posts } from "@/lib/journal";
-import { NewsletterBand } from "@/components/newsletter-band";
+import { VisitCta } from "@/components/visit-cta";
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -51,7 +51,7 @@ export default async function PostPage({ params }: PageProps<"/journal/[slug]">)
           </Link>
         </div>
       </article>
-      <NewsletterBand />
+      <VisitCta />
     </>
   );
 }

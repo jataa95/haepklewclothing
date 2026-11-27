@@ -29,8 +29,7 @@ export default function VisitPage() {
               <br />
               {site.address.line2}
             </p>
-            {/* TODO(owner): confirm opening hours */}
-            <p className="mt-2 text-[13px] text-muted">Mon–Sat, 10:00–19:00</p>
+            <p className="mt-2 text-[13px] text-muted">{site.hours}</p>
           </div>
           <div>
             <p className="label mb-3">(Phone / WhatsApp)</p>

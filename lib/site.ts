@@ -16,5 +16,7 @@ export const site = {
     tiktok: "https://www.tiktok.com/@haepklewclothing",
     instagram: "https://www.instagram.com/haepklew",
   },
+  // TODO(owner): confirm opening hours
+  hours: "Mon–Sat, 10:00–19:00",
   timeZone: "Africa/Lagos",
 } as const;
